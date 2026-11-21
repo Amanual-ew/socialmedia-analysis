@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/*
+  Dark mode: the colours used in the components (white, slate, a few accents) are redefined when the
+  <html> element has the "dark" class, so every component switches without needing its own dark styles.
+*/
+.dark {
+  color-scheme: dark;
+  --color-white: #111827;
+  --color-slate-50: #1a2233;
+  --color-slate-100: #1e293b;
+  --color-slate-200: #2b3649;
+  --color-slate-300: #3b4658;
+  --color-slate-400: #64748b;
+  --color-slate-500: #94a3b8;
+  --color-slate-600: #b6c2d3;
+  --color-slate-700: #d5dde8;
+  --color-slate-800: #e8edf3;
+  --color-slate-900: #f8fafc;
+  --color-blue-50: #172554;
+  --color-blue-700: #93c5fd;
+  --color-rose-50: #3b1219;
+  --color-rose-200: #7f1d1d;
+  --color-rose-600: #fb7185;
+  --color-rose-700: #fda4af;
+  --color-emerald-50: #0b2a22;
+  --color-emerald-600: #34d399;
+  --color-amber-700: #fbbf24;
+}
+
+.dark body {
+  background-color: #0b1220;
+  color: #f8fafc;
+}
+
+/* "white" is also the text colour on blue buttons, which must stay white. */
+.dark .text-white {
+  color: #ffffff;
+}
+
+.fade-in {
+  animation: fade-in 0.35s ease-out both;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-in {
+    animation: none;
+  }
+}
